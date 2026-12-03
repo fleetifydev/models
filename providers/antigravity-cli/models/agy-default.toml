@@ -7,4 +7,4 @@ context = 1048576
 [fleetify]
 default = true
 label = "Auto"
-note = "Server-pinned model (print mode)"
+note = "The model agy is set to"
