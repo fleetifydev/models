@@ -4,4 +4,6 @@ doc = "https://antigravity.google"
 [fleetify]
 kind = "cli"
 catalog_id = "antigravity-cli"
-supports_live = false
+# The app lists agy's models live over ACP (`agy acp`); these entries are
+# the fallback when that fails, and the lineup older app versions show.
+supports_live = true
